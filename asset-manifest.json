@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-random-quote/static/css/main.b34332f1.css",
+    "main.js": "/react-random-quote/static/js/main.ea08cb28.js",
+    "index.html": "/react-random-quote/index.html",
+    "main.b34332f1.css.map": "/react-random-quote/static/css/main.b34332f1.css.map",
+    "main.ea08cb28.js.map": "/react-random-quote/static/js/main.ea08cb28.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b34332f1.css",
+    "static/js/main.ea08cb28.js"
+  ]
+}
